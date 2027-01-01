@@ -2,6 +2,10 @@
 
 Numbers read from `results/loss_worldclim*.csv`, `results/null_control_worldclim*.json`, `results/sdm_worldclim*.json` and `results/occurrences_merged_summary.json` (2026-10-24).
 
+> **What the headline number was computed on** (not published): the committed file with one row per date, site or record, or `none` and why. `pixi run build-chain-draft` stops without it.
+
+<!-- sample: results/occurrences_merged.csv -->
+
 ## Field-by-field draft
 
 <!-- field: outcome -->
